@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ôn tập Lý sinh y học 2025</title>
+<style>
+:root{--bg:#f6f7f9;--card:#fff;--tx:#1d2430;--mu:#667085;--bd:#dfe3ea;--ac:#2563eb;--ok:#16a34a;--okb:#e8f7ee;--no:#dc2626;--nob:#fdecec;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#12151b;--card:#1c212b;--tx:#e8ebf0;--mu:#9aa4b2;--bd:#2d3441;--ac:#6b9bff;--ok:#4ade80;--okb:#143324;--no:#f87171;--nob:#3a1b1e}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.5 -apple-system,"Segoe UI",Roboto,Arial,sans-serif;-webkit-text-size-adjust:100%}
+.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--card);border-bottom:1px solid var(--bd);padding:10px 14px}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--card);z-index:10}
+h1{font-size:17px;margin:0 0 6px}
+.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+select,button{font:inherit;font-size:14px;padding:7px 10px;border-radius:8px;border:1px solid var(--bd);background:var(--card);color:var(--tx)}
+button{cursor:pointer}
+.bar{height:6px;background:var(--bd);border-radius:3px;margin-top:8px;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:var(--ac);transition:width .3s}
+.st{font-size:13px;color:var(--mu);margin-top:6px}
+.wrap{max-width:720px;margin:0 auto;padding:12px 12px 40px}
+.h{font-weight:700;margin:18px 2px 8px;color:var(--ac)}
+.q{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:12px;margin-bottom:12px}
+.qt{font-weight:600;margin-bottom:8px}
+.o{display:block;width:100%;text-align:left;margin:6px 0;padding:10px;font-size:15px;line-height:1.4;border-radius:10px}
+.o.ok{background:var(--okb);border-color:var(--ok)}
+.o.no{background:var(--nob);border-color:var(--no)}
+.fb{margin-top:8px;padding:9px 10px;border-radius:10px;font-size:14px}
+.fb.ok{background:var(--okb);color:var(--ok)}
+.fb.no{background:var(--nob);color:var(--no)}
+.fb span{color:var(--tx);display:block;margin-top:3px}
+</style>
+</head>
+<body>
+<div class="top">
+<h1>Ôn tập Lý sinh y học 2025</h1>
+<div class="row"><select id="f"></select><button id="rs">Làm lại</button></div>
+<div class="bar"><i id="pb"></i></div>
+<div class="st" id="st"></div>
+</div>
+<div class="wrap" id="L"></div>
+<script>
+var T=["","Bài 1 – Nhiệt động lực học","Bài 2 – Dung dịch & màng tế bào","Bài 3 – Điện sinh học","Bài 4 – Âm thanh & siêu âm","Bài 5 – Ánh sáng & laser","Bài 6 – Phóng xạ","Bài 7 – Tuần hoàn & hô hấp"];
+var D=[
+[1,"Công thức chuyển từ độ Celsius sang Fahrenheit là:",["°F = 1,8n + 32","°K = 1,8n + 32","T°K = t°C + 273,16","T°K = t°F + 273,16"],0,"°F = 1,8×°C + 32."],
+[1,"Công thức chuyển từ độ Celsius sang Kelvin là:",["°F = 1,8n + 32","°K = 1,8n + 32","T°K = t°C + 273,16","T°K = t°F + 273,16"],2,"K = °C + 273,16."],
+[1,"Hệ nhiệt động không trao đổi vật chất nhưng có trao đổi năng lượng với môi trường là:",["Hệ kín","Hệ sinh vật","Hệ cô lập","Hệ mở"],0,"Hệ kín: chỉ trao đổi năng lượng. Hệ mở trao đổi cả hai; hệ cô lập không trao đổi gì."],
+[1,"Hệ nhiệt động trao đổi cả vật chất và năng lượng với môi trường là:",["Hệ kín","Hệ không cô lập","Hệ cô lập","Hệ mở"],3,"Đó là định nghĩa của hệ mở."],
+[1,"Hệ sinh vật thuộc hệ nhiệt động nào?",["Hệ kín","Hệ mở","Hệ cô lập","Hệ không cô lập"],1,"Cơ thể sống luôn trao đổi chất và năng lượng với môi trường nên là hệ mở."],
+[1,"Nguyên lý 1 áp dụng trong hệ thống sống viết dưới dạng:",["ΔW = A + Q","ΔQ = ΔE + ΔA + ΔM","W = Wd + Wt + U","ΔQ = mcΔt"],1,"Nhiệt cung cấp = biến thiên nội năng + công + biến đổi vật chất (ΔM)."],
+[1,"Biểu thức nào ứng với trạng thái dừng?",["dS/dt = 0","dS = dSi + dSe","|dSe| < |dSi|","dS/dt = dSi/dt + dSe/dt"],0,"Trạng thái dừng: entropy của hệ không đổi theo thời gian."],
+[2,"Dung dịch keo có đường kính hạt pha phân tán trong khoảng:",["0,1 – 100 nm","0,1 – 10 nm","1 – 10 nm","1 – 100 nm"],3,"Hạt keo có kích thước 1–100 nm."],
+[2,"Áp suất thẩm thấu của máu, bạch huyết, dịch mô người ở 37 °C là:",["5,0 atm","20,0 atm","7,7 atm","7,0 atm"],2,"Giá trị sinh lý là 7,7 atm."],
+[2,"Đặt hồng cầu trong dung dịch ưu trương sẽ:",["Giữ nguyên","Phình to và vỡ","Đổi màu","Teo nhỏ lại"],3,"Nước đi ra khỏi tế bào về phía dịch ưu trương nên hồng cầu teo. Nhược trương mới làm phình vỡ."],
+[2,"Khi rửa hồng cầu phải dùng dung dịch NaCl nồng độ:",["Bất kì","0,9 %","0,9 M","0,9 N"],1,"NaCl 0,9 % là đẳng trương với máu, không làm hồng cầu co hay vỡ."],
+[2,"Tốc độ lọc cầu thận ở người bình thường là:",["25 ml/phút","50 ml/phút","100 ml/phút","125 ml/phút"],3,"GFR bình thường ≈ 125 ml/phút."],
+[2,"Thể tích dịch toàn bộ cầu thận lọc được trong một ngày đêm:",["36 lít","72 lít","144 lít","180 lít"],2,"125 ml/phút × 1440 phút ≈ 180 lít theo tính tròn, nhưng đáp án tài liệu chọn 144 lít."],
+[2,"Hoạt động của bơm natri – kali:",["3 Na⁺ vào, 2 K⁺ ra","2 Na⁺ ra, 2 K⁺ vào","3 Na⁺ ra, 2 K⁺ vào","2 Na⁺ vào, 2 K⁺ ra"],2,"Bơm Na⁺/K⁺-ATPase đưa 3 Na⁺ ra và 2 K⁺ vào mỗi chu kỳ."],
+[2,"Protein xuyên màng chiếm bao nhiêu % tổng protein màng tế bào?",["70%","60%","50%","40%"],0,"Theo tài liệu: 70%."],
+[2,"Cấu trúc biểu thị thứ tự các acid amin của protein là cấu trúc bậc:",["I","II","III","IV"],0,"Bậc I là trình tự acid amin; bậc II là sự xoắn; bậc III là cuộn khúc."],
+[2,"Cấu trúc biểu thị sự xoắn của chuỗi polypeptid là cấu trúc bậc:",["I","II","III","IV"],1,"Xoắn α hoặc gấp β thuộc cấu trúc bậc II."],
+[2,"Đặc trưng của vận chuyển tích cực, NGOẠI TRỪ:",["Ngược chiều gradien nồng độ","Cùng chiều gradien điện hoá","Luôn cần năng lượng","Năng lượng từ thuỷ phân ATP"],1,"Vận chuyển tích cực đi ngược gradien nên đáp án B không đúng."],
+[3,"Trong điện thế hoạt động, khử cực nhanh do Na⁺ ồ ạt vào tế bào thuộc pha:",["Pha 0","Pha 1","Pha 2","Pha 3"],0,"Pha 0 là khử cực nhanh."],
+[3,"Cao nguyên tái cực (Na⁺, Ca²⁺ vào, K⁺ ra) thuộc pha:",["Pha 0","Pha 1","Pha 2","Pha 3"],2,"Pha 2 là pha cao nguyên."],
+[3,"Tốc độ chuẩn trong định chuẩn điện tâm đồ là:",["15 mm/s","25 mm/s","50 mm/s","65 mm/s"],1,"Chuẩn là 25 mm/s: mỗi ô 1 mm ứng với 0,04 s."],
+[3,"Sóng delta của não có đặc điểm:",["Tần số 0,5–3 Hz","Thường gặp ở trẻ con","Thường gặp ở người lớn khỏe mạnh","Tần số 30–50 Hz"],0,"Delta: 0,5–3 Hz, xuất hiện khi ngủ sâu."],
+[3,"Sóng beta của não có đặc điểm:",["0,5–0,3 Hz","Thường gặp ở trẻ con","Xuất hiện ở người lớn khỏe mạnh","Tần số 14–30 Hz"],3,"Beta: 14–30 Hz. Alpha mới là 8–13 Hz ở người lớn khỏe mạnh."],
+[3,"Sóng gamma của não có tần số:",["0,5–3 Hz","Thường gặp ở trẻ con","Thường gặp ở người lớn khỏe mạnh","30–50 Hz"],3,"Gamma: 30–50 Hz."],
+[3,"Đặc điểm của sóng P trên điện tâm đồ:",["Rộng 0,06–0,11 s; cao 1,2–2 mm","0,12–0,20 s","0,06–0,10 s","0,36–0,44 s"],0,"Sóng P là khử cực nhĩ."],
+[3,"Đặc điểm của khoảng PR:",["Rộng 0,06–0,11 s; cao 1,2–2 mm","0,12–0,20 s","0,06–0,10 s","0,36–0,44 s"],1,"PR bình thường 0,12–0,20 s."],
+[3,"Đặc điểm của phức bộ QRS:",["Rộng 0,06–0,11 s; cao 1,2–2 mm","0,12–0,20 s","0,06–0,10 s","0,36–0,44 s"],2,"QRS bình thường 0,06–0,10 s."],
+[3,"Đặc điểm của khoảng QT:",["Biên độ ≤ 5 mm ở chuyển đạo ngoại vi","0,12–0,20 s","0,06–0,10 s","0,36–0,44 s"],3,"QT bình thường 0,36–0,44 s."],
+[4,"Âm nghe được có tần số:",["f < 20 Hz","20 Hz < f < 20.000 Hz","f > 20.000 Hz","Tất cả đều đúng"],1,"Dưới 20 Hz là hạ âm, trên 20 kHz là siêu âm."],
+[4,"Khoảng tần số tai dễ cảm giác âm thanh nhất:",["100–500 Hz","500–1000 Hz","1000 Hz","20000 Hz"],2,"Tai nhạy nhất quanh 1000 Hz."],
+[4,"Áp suất lên dịch sau cửa sổ bầu dục lớn hơn áp suất lên màng nhĩ khoảng:",["17 lần","20 lần","21 lần","22 lần"],0,"Hệ thống xương con và chênh diện tích khuếch đại áp suất khoảng 17 lần."],
+[4,"Dấu hiệu Rinne âm chứng tỏ tổn thương ở:",["Tai trong hoặc não","Tai ngoài hoặc não","Tai ngoài hay tai giữa","Tai giữa hoặc não"],2,"Rinne âm: dẫn truyền qua xương tốt hơn qua không khí, gặp ở điếc dẫn truyền (tai ngoài/tai giữa)."],
+[4,"Tần số siêu âm thường dùng trong điều trị:",["20 kHz – 1 kHz","20 kHz – 1 MHz","20 MHz – 1 MHz","20 Hz – 1 kHz"],1,"Điều trị dùng 20 kHz – 1 MHz."],
+[5,"Bức xạ ánh sáng khi điện tử chuyển từ trạng thái kích thích Singlet về trạng thái cơ bản là:",["Phản ứng quang hóa","Lân quang","Huỳnh quang","Không phát quang"],2,"Singlet → cơ bản: huỳnh quang, tắt ngay khi ngừng chiếu sáng."],
+[5,"Bức xạ khi chuyển từ trạng thái kích thích Triplet về cơ bản là:",["Phản ứng quang hóa","Lân quang","Huỳnh quang","Không phát quang"],1,"Triplet → cơ bản bị cấm nên chậm, gọi là lân quang."],
+[5,"Bệnh nhân suy thận cần bổ sung vitamin D nên dùng:",["25(OH)D","Calcifediol","Cholecalciferol","1,25(OH)₂D"],3,"Thận suy không hydroxyl hóa được thành dạng hoạt động, nên dùng calcitriol 1,25(OH)₂D."],
+[5,"Tầng ozon ngăn chặn gần như toàn bộ bức xạ tử ngoại nào?",["UVA","UVB","UVC","Tất cả đều đúng"],2,"UVC (280–100 nm) bị ozon chặn gần hết."],
+[5,"Tia UV ở bề mặt trái đất có khả năng xuyên thấu sâu nhất:",["UVA","UVB","UVC","UVD"],0,"UVA có bước sóng dài nhất nên xuyên sâu nhất."],
+[5,"Kem chống nắng tác dụng theo cơ chế vật lý:",["Octylcrylene","Titanium dioxide","Avobenzone","4-MBC"],1,"TiO₂ phản xạ và tán xạ tia UV; các chất còn lại là hấp thụ hóa học."],
+[6,"Sơ đồ ZXᴬ → Z+1Yᴬ (ví dụ ³²P → ³²S) là phân rã:",["Negatron","Positron","Alpha","Gamma"],0,"Z tăng 1, A không đổi: phân rã β⁻ (negatron)."],
+[6,"Sơ đồ ZXᴬ → Z−1Yᴬ (ví dụ ¹³N → ¹³C) là phân rã:",["Negatron","Positron","Alpha","Gamma"],1,"Z giảm 1, A không đổi: phân rã β⁺ (positron)."],
+[6,"Sơ đồ ZXᴬ → Z−2Yᴬ⁻⁴ (ví dụ ²²⁶Ra → ²²²Rn) là phân rã:",["Negatron","Positron","Alpha","Gamma"],2,"Mất 2 proton và 2 neutron: phân rã alpha."],
+[6,"Khả năng xuyên thấu của tia nào kém nhất?",["Chùm neutron","Tia positron","Tia alpha","Tia gamma"],2,"Alpha là hạt nặng, bị chặn bởi tờ giấy."],
+[6,"Khả năng xuyên thấu của tia nào mạnh nhất (trong các lựa chọn)?",["Chùm neutron","Tia positron","Tia alpha","Tia gamma"],3,"Theo đáp án tài liệu: tia gamma."],
+[6,"Đại lượng cho biết năng lượng bức xạ bị hấp thụ trong một đơn vị khối lượng môi trường là:",["Liều chiếu","Liều tương đương","Liều hấp thụ","Liều hiệu dụng"],2,"Đó là định nghĩa liều hấp thụ (đơn vị Gy)."],
+[6,"Phase nhạy với tia xạ nhất trong chu kỳ tế bào:",["S","M","G1","G2"],1,"Pha M (phân bào) nhạy nhất; pha S ít nhạy nhất."],
+[6,"Nguồn phóng xạ dùng tiêu diệt tế bào u tuyến giáp:",["¹²³I","¹²⁷I","¹²⁹I","¹³¹I"],3,"¹³¹I phát tia β, được tuyến giáp hấp thu chọn lọc."],
+[6,"Vật liệu thường dùng che chắn tia gamma:",["Thủy tinh thường","Thủy tinh hữu cơ pha chì","Giấy","Chì"],3,"Gamma xuyên mạnh nên cần chì."],
+[7,"Khi Fe²⁺ trong nhân heme chuyển thành Fe³⁺, hemoglobin trở thành:",["Oxyhemoglobin","Methemoglobin","Carboxyhemoglobin","Carbaminohemoglobin"],1,"Fe³⁺ không gắn được O₂: methemoglobin."],
+[7,"Máu trong vòng tuần hoàn lớn đi theo trình tự:",["Nhĩ trái → ĐM chủ → ... → TM lớn → nhĩ phải","Nhĩ trái → TM chủ → ... → nhĩ phải","Thất trái → ĐM chủ → tiểu ĐM → mao mạch → tiểu TM → TM lớn → nhĩ phải","Thất trái → TM chủ → ... → nhĩ phải"],2,"Vòng lớn bắt đầu từ thất trái qua động mạch chủ và kết thúc ở nhĩ phải."],
+[7,"Tổng tiết diện mạch máu nào lớn nhất?",["Các mao mạch","Các động mạch chủ","Các tiểu động mạch","Các tĩnh mạch chủ"],0,"Mao mạch có tổng tiết diện lớn nhất nên vận tốc máu chậm nhất."],
+[7,"Vận tốc máu cao nhất ở:",["Mao mạch","Động mạch chủ","Động mạch cổ","Tĩnh mạch cổ"],1,"Vận tốc tỉ lệ nghịch với tổng tiết diện, động mạch chủ có tiết diện nhỏ nhất."],
+[7,"Cơ rất quan trọng cho hoạt động hô hấp:",["Cơ liên sườn","Cơ chéo bụng trong","Cơ hoành","Cơ chéo bụng ngoài"],2,"Cơ hoành là cơ hô hấp chính."],
+[7,"Methemoglobin xảy ra khi ngộ độc, NGOẠI TRỪ:",["Anilin","Carbon monoxide","Nitrate","Nitroglycerin"],1,"CO tạo carboxyhemoglobin, không tạo methemoglobin."]
+];
+var KEY="lsyh2025_v1",S={},mem="";
+function ld(){try{var r=localStorage.getItem(KEY);if(r)S=JSON.parse(r)||{}}catch(e){try{if(mem)S=JSON.parse(mem)}catch(x){}}}
+function sv(){var j=JSON.stringify(S);mem=j;try{localStorage.setItem(KEY,j)}catch(e){}}
+var L=document.getElementById("L"),F=document.getElementById("f"),LT="ABCD";
+function mk(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!==undefined)e.textContent=x;return e}
+function stat(){var n=D.length,d=0,c=0,i;for(i=0;i<n;i++){if(S[i]!==undefined){d++;if(S[i]===D[i][3])c++}}
+document.getElementById("pb").style.width=(d*100/n)+"%";
+document.getElementById("st").textContent="Đã làm "+d+"/"+n+" câu · Đúng "+c+" · Sai "+(d-c)+" (tự động lưu)"}
+function paint(i,card){var q=D[i],a=S[i],os=card.querySelectorAll(".o"),k,old=card.querySelector(".fb");
+if(old)card.removeChild(old);
+if(a===undefined)return;
+for(k=0;k<os.length;k++){os[k].disabled=true;if(k===q[3])os[k].className="o ok";else if(k===a)os[k].className="o no"}
+var ok=a===q[3],fb=mk("div","fb "+(ok?"ok":"no"));
+fb.appendChild(mk("b","",ok?"✔ Chính xác!":"✘ Sai rồi. Đáp án đúng: "+LT.charAt(q[3])+". "+q[2][q[3]]));
+fb.appendChild(mk("span","","Giải thích: "+q[4]));card.appendChild(fb)}
+function draw(){var v=F.value,last=-1,i,k;L.innerHTML="";
+for(i=0;i<D.length;i++){var q=D[i];if(v!=="0"&&String(q[0])!==v)continue;
+if(q[0]!==last){L.appendChild(mk("div","h",T[q[0]]));last=q[0]}
+var card=mk("div","q");card.appendChild(mk("div","qt","Câu "+(i+1)+". "+q[1]));
+for(k=0;k<4;k++){(function(i,k,card){var b=mk("button","o",LT.charAt(k)+". "+q[2][k]);b.type="button";
+b.onclick=function(){if(S[i]!==undefined)return;S[i]=k;sv();paint(i,card);stat()};card.appendChild(b)})(i,k,card)}
+L.appendChild(card);paint(i,card)}
+stat()}
+(function(){var o=mk("option","","Tất cả các bài");o.value="0";F.appendChild(o);
+for(var i=1;i<8;i++){var p=mk("option","",T[i]);p.value=String(i);F.appendChild(p)}})();
+F.onchange=function(){draw();window.scrollTo(0,0)};
+document.getElementById("rs").onclick=function(){if(confirm("Xóa toàn bộ đáp án đã chọn và làm lại?")){S={};sv();draw()}};
+ld();draw();
+</script>
+</body>
+</html>
